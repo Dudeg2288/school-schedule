@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "weekday": "четверг",
+  "class": "11.1",
+  "group": 2,
+  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_3_dekabrya.pdf",
+  "lessons": [
+    {
+      "n": 5,
+      "start": "11:40",
+      "end": "12:20",
+      "subject": "Английский язык",
+      "room": "4.2.24",
+      "teacher": "Матвиенко Е.В.",
+      "changed": false,
+      "room_changed": false
+    },
+    {
+      "n": 6,
+      "start": "12:40",
+      "end": "13:20",
+      "subject": "Геометрия",
+      "room": "3.4.04-1",
+      "teacher": "Подуфалова Т.В.",
+      "changed": true,
+      "room_changed": false
+    },
+    {
+      "n": 7,
+      "start": "13:30",
+      "end": "14:10",
+      "subject": "Геометрия",
+      "room": "3.4.04-1",
+      "teacher": "Подуфалова Т.В.",
+      "changed": true,
+      "room_changed": false
+    }
+  ]
+}
