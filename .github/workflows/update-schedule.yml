@@ -1,0 +1,30 @@
+# Положи в репозиторий как .github/workflows/update-schedule.yml
+# рядом с school_schedule.py. Результат — schedule.json в корне репозитория.
+name: Update schedule
+
+on:
+  schedule:
+    - cron: "0 19 * * *"     # 22:00 по Москве (19:00 UTC)
+    - cron: "30 3 * * 1-6"   # 06:30 по Москве — повторная проверка утром
+  workflow_dispatch:         # ручной запуск кнопкой
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pdfplumber
+      - name: Parse latest replacements
+        run: python school_schedule.py --fetch --cls 11.1 --group 2 -o schedule.json
+      - name: Commit if changed
+        run: |
+          git config user.name "schedule-bot"
+          git config user.email "schedule-bot@users.noreply.github.com"
+          git add schedule.json
+          git diff --cached --quiet || (git commit -m "update schedule" && git push)
