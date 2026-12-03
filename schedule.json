@@ -1,17 +1,47 @@
 {
-  "date": "2026-12-03",
-  "weekday": "четверг",
+  "date": "2026-12-04",
+  "weekday": "пятница",
   "class": "11.1",
   "group": 2,
-  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_3_dekabrya.pdf",
+  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_4_dekabrya.pdf",
   "lessons": [
+    {
+      "n": 2,
+      "start": "08:55",
+      "end": "09:35",
+      "subject": "Английский язык",
+      "room": "4.2.25",
+      "teacher": "Плохих Е.А.",
+      "changed": true,
+      "room_changed": false
+    },
+    {
+      "n": 3,
+      "start": "09:50",
+      "end": "10:30",
+      "subject": "Физика",
+      "room": "2.2.08",
+      "teacher": "Копылова И.В.",
+      "changed": true,
+      "room_changed": false
+    },
+    {
+      "n": 4,
+      "start": "10:40",
+      "end": "11:20",
+      "subject": "Биология",
+      "room": "2.2.12-2",
+      "teacher": "Панова Е.В.",
+      "changed": false,
+      "room_changed": false
+    },
     {
       "n": 5,
       "start": "11:40",
       "end": "12:20",
-      "subject": "Английский язык",
-      "room": "4.2.24",
-      "teacher": "Матвиенко Е.В.",
+      "subject": "\"Технологии современного производства\"",
+      "room": "3.8.02",
+      "teacher": "Корягин С.А.",
       "changed": false,
       "room_changed": false
     },
@@ -19,20 +49,20 @@
       "n": 6,
       "start": "12:40",
       "end": "13:20",
-      "subject": "Геометрия",
+      "subject": "Алгебра",
       "room": "3.4.04-1",
       "teacher": "Подуфалова Т.В.",
-      "changed": true,
+      "changed": false,
       "room_changed": false
     },
     {
       "n": 7,
       "start": "13:30",
       "end": "14:10",
-      "subject": "Геометрия",
+      "subject": "Алгебра",
       "room": "3.4.04-1",
       "teacher": "Подуфалова Т.В.",
-      "changed": true,
+      "changed": false,
       "room_changed": false
     }
   ]
