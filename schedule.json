@@ -1,15 +1,25 @@
 {
-  "date": "2026-12-14",
-  "weekday": "вторник",
+  "date": "2026-12-17",
+  "weekday": "четверг",
   "class": "11.1",
   "group": 2,
-  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_15_dekabrya.pdf",
+  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_17_dekabrya.pdf",
   "lessons": [
+    {
+      "n": 1,
+      "start": "08:00",
+      "end": "08:40",
+      "subject": "Геометрия",
+      "room": "3.4.04-1",
+      "teacher": "Подуфалова Т.В.",
+      "changed": false,
+      "room_changed": false
+    },
     {
       "n": 2,
       "start": "08:55",
       "end": "09:35",
-      "subject": "Вероятность и статистика",
+      "subject": "Геометрия",
       "room": "3.4.04-1",
       "teacher": "Подуфалова Т.В.",
       "changed": false,
@@ -29,9 +39,9 @@
       "n": 4,
       "start": "10:40",
       "end": "11:20",
-      "subject": "Английский язык",
-      "room": "4.2.24",
-      "teacher": "Матвиенко Е.В.",
+      "subject": "Литература",
+      "room": "2.2.06",
+      "teacher": "Глибина А.А.",
       "changed": false,
       "room_changed": false
     },
@@ -39,9 +49,9 @@
       "n": 5,
       "start": "11:40",
       "end": "12:20",
-      "subject": "Физическая культура",
-      "room": null,
-      "teacher": "Рубцова С.В.",
+      "subject": "Английский язык",
+      "room": "4.2.24",
+      "teacher": "Матвиенко Е.В.",
       "changed": false,
       "room_changed": false
     },
@@ -49,29 +59,9 @@
       "n": 6,
       "start": "12:40",
       "end": "13:20",
-      "subject": "Информатика",
-      "room": "3.2.08",
-      "teacher": "Архипова В.Г.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 7,
-      "start": "13:30",
-      "end": "14:10",
-      "subject": "Литература",
-      "room": "2.2.06",
-      "teacher": "Глибина А.А.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 8,
-      "start": "14:30",
-      "end": "15:10",
-      "subject": "Литература",
-      "room": "2.2.06",
-      "teacher": "Глибина А.А.",
+      "subject": "История",
+      "room": "4.2.03",
+      "teacher": "Котенко Н.К.",
       "changed": false,
       "room_changed": false
     }
