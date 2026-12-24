@@ -1,47 +1,17 @@
 {
-  "date": "2026-12-24",
-  "weekday": "четверг",
+  "date": "2026-12-25",
+  "weekday": "пятница",
   "class": "11.1",
   "group": 2,
-  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_24_dekabrya.pdf",
+  "source": "https://co-kudrovo-r41.gosweb.gosuslugi.ru/netcat_files/userfiles/Zamena_na_25_dekabrya.pdf",
   "lessons": [
     {
       "n": 1,
       "start": "08:00",
       "end": "08:40",
-      "subject": "Геометрия",
-      "room": "3.4.04-1",
-      "teacher": "Подуфалова Т.В.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 2,
-      "start": "08:55",
-      "end": "09:35",
-      "subject": "Геометрия",
-      "room": "3.4.04-1",
-      "teacher": "Подуфалова Т.В.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 3,
-      "start": "09:50",
-      "end": "10:30",
-      "subject": "Обществознание",
-      "room": "4.2.06",
-      "teacher": "Котенко Н.К.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 4,
-      "start": "10:40",
-      "end": "11:20",
-      "subject": "Литература",
-      "room": "2.2.06",
-      "teacher": "Глибина А.А.",
+      "subject": "Английский язык",
+      "room": "4.2.25",
+      "teacher": "Плохих Е.А.",
       "changed": false,
       "room_changed": false
     },
@@ -49,19 +19,9 @@
       "n": 5,
       "start": "11:40",
       "end": "12:20",
-      "subject": "Английский язык",
-      "room": "4.2.24",
-      "teacher": "Матвиенко Е.В.",
-      "changed": false,
-      "room_changed": false
-    },
-    {
-      "n": 6,
-      "start": "12:40",
-      "end": "13:20",
-      "subject": "История",
-      "room": "4.2.03",
-      "teacher": "Котенко Н.К.",
+      "subject": "Алгебра",
+      "room": "3.4.04-1",
+      "teacher": "Подуфалова Т.В.",
       "changed": false,
       "room_changed": false
     }
